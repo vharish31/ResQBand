@@ -1,0 +1,1 @@
+Note: Backend localhost:8000 needed only for real device data (host separately).\n\n## Full Stack:\n- Backend: Follow ../backend/TODO-render.md → Render.com\n- Update script.js localhost → your-render-app.onrender.com\n- Redeploy Vercel

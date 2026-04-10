@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResqBand Safety Sentinel - Live Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1 class="logo">🚨 ResqBand Sentinel</h1>
+      <p>Real-time Health Monitoring Dashboard</p>
+    </div>
+
+    <div class="status-bar">
+      <span id="status">Status: Disconnected</span>
+      <div>
+        <button id="connect-btn" class="connect-btn">Connect</button>
+        <button id="demo-btn" class="demo-btn">Demo Stream</button>
+      </div>
+    </div>
+
+    <div id="alert-banner" class="alert-banner"></div>
+
+    <div class="live-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>BPM</th>
+            <th>SpO2</th>
+            <th>Motion</th>
+            <th>Score</th>
+            <th>Risk</th>
+            <th>Alert</th>
+            <th>Valid</th>
+          </tr>
+        </thead>
+        <tbody id="table-body">
+          <tr><td colspan="8" style="text-align:center; color:#888;">Connect to start monitoring...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+
+    <div class="charts-grid">
+      <div class="chart-container">
+        <h3>Safety Score Trend</h3>
+        <canvas id="trend-chart"></canvas>
+      </div>
+      <div class="chart-container">
+        <h3>BPM Gauge</h3>
+        <canvas id="bpm-gauge" width="300" height="300"></canvas>
+      </div>
+      <div class="chart-container">
+        <h3>Live Safety Score Meter</h3>
+        <div class="score-meter">
+          <canvas id="score-meter" width="300" height="300"></canvas>
+          <div class="score-overlay">
+            <div id="score-value" class="score-number">100</div>
+            <div id="score-label" class="score-label">LOW RISK</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

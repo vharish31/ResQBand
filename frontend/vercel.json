@@ -1,0 +1,14 @@
+{
+  "framework": null,
+  "buildCommand": "echo 'Static site - no build needed'",
+  "outputDirectory": ".",
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public,max-age=3600" }
+      ]
+    }
+  ]
+}
